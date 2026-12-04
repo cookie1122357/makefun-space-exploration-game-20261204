@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Stardrift Survey — 星渊勘测</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #04060f; height: 100%; overflow: hidden; }
+  #wrap { display: flex; align-items: center; justify-content: center; height: 100vh; }
+  canvas { width: min(100vw, calc(100vh * 16 / 9)); height: min(100vh, calc(100vw * 9 / 16)); display: block; background: #04060f; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<script src="src/config.js"></script>
+<script src="src/rng.js"></script>
+<script src="src/worldgen.js"></script>
+<script src="src/physics.js"></script>
+<script src="src/collision.js"></script>
+<script src="src/ship.js"></script>
+<script src="src/scanning.js"></script>
+<script src="src/discoveries.js"></script>
+<script src="src/progression.js"></script>
+<script src="src/input.js"></script>
+<script src="src/render_world.js"></script>
+<script src="src/render_ship_fx.js"></script>
+<script src="src/ui_hud.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+<script>
+  SD.boot({ seed: 20261204 });
+</script>
+</body>
+</html>
